@@ -1,1 +1,5 @@
-# README.md
+# Developer GIROSOFT
+- C#
+- ASP.NET
+- MSSQL
+- HTML/CSS/JS
